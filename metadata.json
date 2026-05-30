@@ -1,0 +1,12 @@
+{
+  "name": "TBC Thumbnail Background Caption",
+  "description": "A 100% Free All-in-One AI Creator Studio featuring an advanced AI Thumbnail Maker & Layer Studio, automated AI Speech-to-Text Caption Generator, and high-fidelity AI Background Remover.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
